@@ -21,7 +21,7 @@
 dependencies:
   pos_printer_manager:
     git:
-      url: https://github.com/your-repo/pos_printer_manager.git
+      url: https://github.com/KickNext/pos_printer_manager.git
 ```
 
 ## Быстрый старт
